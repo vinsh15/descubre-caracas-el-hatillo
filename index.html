@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caracas y El Hatillo · Guía turística</title>
+<meta name="description" content="Diez lugares, sus tradiciones y lo que hay que probar en Caracas y El Hatillo, con la historia de cada sitio, fotos y cómo llegar.">
+<meta name="theme-color" content="#E4EEF7">
+<meta property="og:title" content="Caracas y El Hatillo · Guía turística">
+<meta property="og:description" content="Un día en el centro de Caracas y una tarde en El Hatillo.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="estilos.css?v=17bbdff0">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="progreso" aria-hidden="true"></div>
+
+<header class="portada">
+  <div class="ancho portada-rejilla">
+    <div class="portada-texto">
+      <p class="nota nota-portada">guía para un día de paseo</p>
+      <h1>Un día en Caracas, <span class="subrayado">una tarde en El&nbsp;Hatillo</span></h1>
+      <p class="entrada">Cinco paradas en el centro histórico de Caracas, cinco en el pueblo de El Hatillo y lo que vale la pena comer por el camino. Cada lugar trae su historia, su foto y el botón para llegar.</p>
+      <div class="acciones">
+        <a class="boton celeste" href="#distrito-capital">Empezar por Caracas</a>
+        <a class="boton blanco" href="#mapa-ruta">Ver el mapa</a>
+      </div>
+    </div>
+    <div class="carrusel" role="region" aria-roledescription="carrusel" aria-label="Fotos de la portada">
+      <span class="cinta cinta-1" aria-hidden="true"></span><span class="cinta cinta-2" aria-hidden="true"></span>
+      <div class="diapos">
+        <figure class="diapo"><img src="img/hero.jpg" width="1024" height="768" alt="El Ávila (Waraira Repano) se levanta sobre los edificios de Caracas" loading="eager" decoding="async"><figcaption>El Ávila sobre Caracas</figcaption></figure>
+        <figure class="diapo"><img src="img/teleferico.jpg" width="1024" height="683" alt="Cabinas del teleférico sobre el bosque del Ávila, con Caracas al fondo" loading="lazy" decoding="async"><figcaption>Subiendo al Ávila en teleférico</figcaption></figure>
+        <figure class="diapo"><img src="img/hatillo.jpg" width="1100" height="825" alt="Calle de El Hatillo con casas coloniales pintadas de colores" loading="lazy" decoding="async"><figcaption>Las calles de El Hatillo</figcaption></figure>
+        <figure class="diapo"><img src="img/iglesia_hatillo.jpg" width="1100" height="825" alt="Fachada blanca de la Iglesia Santa Rosalía de Palermo" loading="lazy" decoding="async"><figcaption>Iglesia Santa Rosalía, El Hatillo</figcaption></figure>
+        <figure class="diapo"><img src="img/churros.jpg" width="1100" height="825" alt="Churros bañados en chocolate, fotografiados en El Hatillo" loading="lazy" decoding="async"><figcaption>Churros con chocolate en El Hatillo</figcaption></figure>
+      </div>
+      <div class="carrusel-controles">
+        <button class="pausa" type="button" aria-label="Pausar las fotos"></button>
+        <div class="puntos" role="group" aria-label="Elegir foto"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="barra" aria-label="Secciones">
+  <div class="ancho barra-dentro">
+    <a href="#distrito-capital">Caracas</a>
+    <a href="#tradiciones">Tradiciones</a>
+    <a href="#gastronomia">Comida</a>
+    <a href="#el-hatillo">El Hatillo</a>
+    <a href="#fiesta-patronal">Su fiesta</a>
+    <a href="#dulces">Dulces</a>
+    <a href="#mapa-ruta">Mapa</a>
+  </div>
+</nav>
+
+<main id="contenido">
+
+<section id="distrito-capital" class="seccion fondo-celeste" aria-labelledby="t-dc">
+  <div class="ancho">
+    <header class="cabecera">
+      <h2 id="t-dc">Caracas: cinco paradas en el centro</h2>
+      <p>Las cuatro primeras están a pocas cuadras unas de otras, alrededor de la Plaza Bolívar; el teleférico queda un poco más al este, en Maripérez.</p>
+      <p class="nota nota-flecha" aria-hidden="true">¡aquí empieza el paseo!</p>
+    </header>
+    <div class="rejilla lugares">
+      <article class="tarjeta destacada lugar" data-numero="1">
+        <figure class="foto"><img src="img/panteon.jpg" width="1100" height="734" alt="Fachada blanca del Panteón Nacional con sus torres, frente al Ávila" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Panteón Nacional</h3>
+          <p>Antes de ser panteón fue la Iglesia de la Santísima Trinidad. Antonio Guzmán Blanco decretó el cambio el 27 de marzo de 1874 y, desde el 28 de octubre de 1876, aquí descansan los restos de Simón Bolívar, junto a los de próceres de la Independencia y otras figuras del país.</p>
+          <p class="consejo">Visítalo con calma y en silencio: es uno de los lugares más solemnes de Caracas.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Pante%C3%B3n%20Nacional%2C%20Caracas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Panteón Nacional, Caracas (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+      <article class="tarjeta lugar" data-numero="2">
+        <figure class="foto"><img src="img/plaza_ccs.jpg" width="640" height="480" alt="Estatua ecuestre de Bolívar entre los árboles de la Plaza Bolívar de Caracas" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Plaza Bolívar de Caracas</h3>
+          <p>Fue la Plaza Mayor desde la fundación de la ciudad, en 1567: ahí estaban el mercado, el cabildo y la iglesia. La estatua ecuestre de Bolívar que la preside se inauguró el 7 de noviembre de 1874.</p>
+          <p class="consejo">Camina sin prisa y siéntate un rato bajo los árboles: es ideal para ver a los caraqueños en su día a día.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Plaza%20Bol%C3%ADvar%20de%20Caracas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Plaza Bolívar de Caracas (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+      <article class="tarjeta lugar" data-numero="3">
+        <figure class="foto"><img src="img/casa_natal.jpg" width="825" height="1100" alt="Portada colonial de la Casa Natal del Libertador" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Casa Natal del Libertador</h3>
+          <p>Bolívar nació en esta casa el 24 de julio de 1783. En 1912 una sociedad patriótica la compró y se la donó al Estado; después de restaurarla, abrió como museo en 1921.</p>
+          <p class="consejo">Ideal para ir en familia: sus salas muestran cómo se vivía en la Caracas colonial.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Natal%20del%20Libertador%2C%20Caracas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Casa Natal del Libertador, Caracas (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+      <article class="tarjeta lugar" data-numero="4">
+        <figure class="foto"><img src="img/museo_sacro.jpg" width="1100" height="825" alt="Fachada verde y blanca del Museo Sacro de Caracas" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Museo Sacro de Caracas</h3>
+          <p>Pegado a la Catedral, donde antes estaba su cementerio. El edificio de 1884 fue el Colegio Episcopal; es Monumento Histórico Nacional desde 1981 y museo de arte religioso desde 1993.</p>
+          <p class="consejo">Combínalo con la Plaza Bolívar y la Catedral: están una al lado de la otra.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Museo%20Sacro%20de%20Caracas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Museo Sacro de Caracas (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+      <article class="tarjeta lugar" data-numero="5">
+        <figure class="foto"><img src="img/teleferico.jpg" width="1024" height="683" alt="Cabinas del teleférico sobre el bosque del Ávila, con Caracas al fondo" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Teleférico Waraira Repano</h3>
+          <p>Funciona desde 1955 y sube de Maripérez a la cima del Ávila en unos 15 minutos. Arriba tienes Caracas de un lado y, si el día está despejado, el mar Caribe del otro. El Ávila es parque nacional desde el 12 de diciembre de 1958.</p>
+          <p class="consejo">Mejor temprano: después del mediodía la montaña suele nublarse.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Telef%C3%A9rico%20Waraira%20Repano%2C%20Marip%C3%A9rez%2C%20Caracas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Teleférico Waraira Repano, Maripérez, Caracas (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tradiciones" class="seccion fondo-rosa" aria-labelledby="t-trad">
+  <div class="ancho">
+    <header class="cabecera">
+      <h2 id="t-trad">Tradiciones de Caracas</h2>
+      <p>Lo que pasa en diciembre y en carnaval, y que cualquier caraqueño te va a contar.</p>
+    </header>
+    <div class="tradiciones">
+      <article class="tradicion">
+        <figure class="foto"><img src="img/hallaca.jpg" width="1100" height="825" alt="Varias manos arman hallacas sobre una mesa: masa extendida en hojas de plátano, guiso, aceitunas, pimentón y hallacas ya amarradas" loading="lazy" decoding="async"></figure>
+        <div><h3>Hallacas en familia</h3>
+          <p>En diciembre se hacen en cadena: alguien prepara el guiso, otro extiende la masa sobre la hoja de plátano, otro rellena y otro amarra. Se hacen muchas, porque se regalan entre familias y vecinos.</p></div>
+      </article>
+      <article class="tradicion">
+        <figure class="foto"><img src="img/parranda.jpg" width="1100" height="798" alt="Músico cantando mientras toca un cuatro venezolano" loading="lazy" decoding="async"></figure>
+        <div><h3>Parrandas navideñas</h3>
+          <p>Grupos de amigos van de casa en casa cantando aguinaldos con cuatro, maracas, furruco y tambor. Donde llegan, se canta y se comparte.</p></div>
+      </article>
+      <article class="tradicion">
+        <figure class="foto"><img src="img/carnaval.jpg" width="960" height="720" alt="Bailarinas de una comparsa de carnaval con trajes de colores" loading="lazy" decoding="async"></figure>
+        <div><h3>Carnaval</h3>
+          <p>Comparsas, disfraces y música en la calle durante los días previos a la Cuaresma.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="gastronomia" class="seccion fondo-menta" aria-labelledby="t-gast">
+  <div class="ancho">
+    <header class="cabecera">
+      <h2 id="t-gast">Qué comer en Caracas</h2>
+      <p>Siete clásicos, del almuerzo a la merienda.</p>
+    </header>
+    <ul class="carta">
+      <li><figure class="foto"><img src="img/pabellon.jpg" width="1100" height="996" alt="Plato de pabellón criollo: arroz, caraotas negras, carne mechada y tajadas" loading="lazy" decoding="async"></figure><div><h3>Pabellón criollo</h3><p>Arroz, caraotas negras, carne mechada y tajadas de plátano maduro. El plato nacional.</p></div></li>
+      <li><figure class="foto"><img src="img/asado_negro.jpg" width="800" height="600" alt="Rodajas de asado negro en su salsa oscura, con arroz y tajadas" loading="lazy" decoding="async"></figure><div><h3>Asado negro</h3><p>Carne de res cocida a fuego lento; el papelón le da el color oscuro y el toque dulce. Receta caraqueña de la Colonia.</p></div></li>
+      <li><figure class="foto"><img src="img/arepa.jpg" width="1000" height="667" alt="Arepas recién asadas en el budare" loading="lazy" decoding="async"></figure><div><h3>Arepas</h3><p>De masa de maíz, asadas en budare y rellenas de queso, carne mechada, pollo o aguacate.</p></div></li>
+      <li><figure class="foto"><img src="img/hallaca2.jpg" width="1100" height="767" alt="Hallacas envueltas en hoja de plátano servidas con pan de jamón" loading="lazy" decoding="async"></figure><div><h3>Hallacas</h3><p>Masa de maíz con guiso de carnes, aceitunas, pasas y alcaparras, envuelta en hoja de plátano.</p></div></li>
+      <li><figure class="foto"><img src="img/cachapa.jpg" width="1100" height="825" alt="Cachapa doblada con queso de mano" loading="lazy" decoding="async"></figure><div><h3>Cachapas</h3><p>De maíz tierno, hechas en budare.</p><p class="nota nota-carta" aria-hidden="true">pídela con queso de mano</p></div></li>
+      <li><figure class="foto"><img src="img/golfeado.jpg" width="640" height="640" alt="Golfeados enrollados y glaseados con papelón" loading="lazy" decoding="async"></figure><div><h3>Golfeados</h3><p>Pan dulce enrollado con papelón, anís y queso blanco.</p></div></li>
+      <li><figure class="foto"><img src="img/chicha.jpg" width="500" height="500" alt="Vaso de chicha venezolana con canela por encima" loading="lazy" decoding="async"></figure><div><h3>Chicha</h3><p>Arroz, leche, azúcar y canela, bien fría.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="el-hatillo" class="seccion fondo-crema" aria-labelledby="t-eh">
+  <div class="ancho">
+    <header class="cabecera">
+      <h2 id="t-eh">El Hatillo: la tarde en el pueblo</h2>
+      <p>Fundado el 12 de junio de 1784, en el estado Miranda. Las cinco paradas están en el casco colonial y se recorren a pie.</p>
+    </header>
+    <div class="rejilla lugares">
+      <article class="tarjeta destacada lugar" data-numero="1">
+        <figure class="foto"><img src="img/plaza_hatillo.jpg" width="1100" height="650" alt="Plaza Bolívar de El Hatillo iluminada de noche" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Plaza Bolívar de El Hatillo</h3>
+          <p>El centro del pueblo, rodeada de casas coloniales. La estatua de Bolívar se puso en 1952, donde antes había un busto de Manuel Escalona.</p>
+          <p class="consejo">Empieza aquí: desde la plaza todo el pueblo se recorre a pie.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Plaza%20Bol%C3%ADvar%20de%20El%20Hatillo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Plaza Bolívar de El Hatillo (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+      <article class="tarjeta lugar" data-numero="2">
+        <figure class="foto"><img src="img/iglesia_hatillo.jpg" width="1100" height="825" alt="Fachada blanca de la Iglesia Santa Rosalía de Palermo" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Iglesia Santa Rosalía de Palermo</h3>
+          <p>Se empezó a construir el 19 de diciembre de 1784 y se bendijo el 3 de septiembre de 1786. Monumento Histórico Nacional desde 1960; la restauró Graziano Gasparini en 1968.</p>
+          <p class="consejo">Está al lado de la plaza, así que puedes verlas en la misma parada.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Iglesia%20Santa%20Rosal%C3%ADa%20de%20Palermo%2C%20El%20Hatillo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Iglesia Santa Rosalía de Palermo, El Hatillo (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+      <article class="tarjeta lugar" data-numero="3">
+        <figure class="foto"><img src="img/hannsi.jpg" width="512" height="639" alt="Patio de Hannsi con plantas, palmeras y una pared de piedra con cascada" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Hannsi</h3>
+          <p>Tienda de artesanía en la calle Bolívar, con piezas de todo el país ordenadas por región: hamacas, cerámica, tejidos, máscaras.</p>
+          <p class="consejo">El lugar para llevarte un recuerdo hecho a mano.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Hannsi%2C%20El%20Hatillo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Hannsi, El Hatillo (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+      <article class="tarjeta lugar" data-numero="4">
+        <figure class="foto"><img src="img/mural.jpg" width="1100" height="620" alt="El Oko-Mural de tapas plásticas en la Plaza Escalona, con guacamayas y girasoles de colores" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Oko-Mural</h3>
+          <p>De Óscar Olivares, hecho con unas 200.000 tapas plásticas recicladas junto a la ONG OkoSpiri y terminado a comienzos de 2020 en la Plaza Escalona: guacamayas, girasoles, el Ávila y un araguaney.</p>
+          <p class="consejo">Una gran foto para tu recorrido, con un mensaje sobre el reciclaje para llevar a casa.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Oko%20Mural%20Plaza%20Escalona%2C%20El%20Hatillo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Oko Mural Plaza Escalona, El Hatillo (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+      <article class="tarjeta lugar" data-numero="5">
+        <figure class="foto"><img src="img/anfiteatro.jpg" width="1100" height="733" alt="Concierto de noche en el Anfiteatro de El Hatillo, con el público frente al escenario" loading="lazy" decoding="async"></figure>
+        <div class="cuerpo">
+          <h3>Anfiteatro El Hatillo</h3>
+          <p>Escenario al aire libre para conciertos, obras y las fiestas del pueblo, como las del aniversario.</p>
+          <p class="consejo">Revisa la programación antes de ir: con un concierto, el ambiente del pueblo cambia por completo.</p>
+          <div class="acciones-tarjeta"><a class="como-llegar" href="https://www.google.com/maps/search/?api=1&amp;query=Anfiteatro%20El%20Hatillo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 6.1 12.3 6.4 12.6a.8.8 0 0 0 1.2 0C12.9 21.3 19 14.2 19 9a7 7 0 0 0-7-7Zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2Z"/></svg><span>Cómo llegar<span class="sr"> a Anfiteatro El Hatillo (abre Google Maps)</span></span></a><button class="quiero" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Quiero ir</span></button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="fiesta-patronal" class="seccion fondo-lavanda" aria-labelledby="t-fp">
+  <div class="ancho fiesta">
+    <figure class="foto fiesta-foto"><img src="img/fiestas.jpg" width="1100" height="727" alt="La iglesia de Santa Rosalía iluminada de noche" loading="lazy" decoding="async"></figure>
+    <div class="fiesta-texto">
+      <h2 id="t-fp">La fiesta de Santa Rosalía</h2>
+      <p>En septiembre, alrededor del día 4, El Hatillo celebra a su patrona con misas, procesiones, música y juegos tradicionales.</p>
+      <h3>La Dama Antañona</h3>
+      <p>Al cierre de las fiestas suele salir la Dama Antañona: las mujeres del pueblo desfilan con trajes de época, peinetas y abanicos. Es patrimonio del municipio desde 2014.</p>
+      <p class="nota" aria-hidden="true">si vas en septiembre, pregunta la fecha del desfile</p>
+    </div>
+  </div>
+</section>
+
+<section id="dulces" class="seccion fondo-rosa" aria-labelledby="t-dul">
+  <div class="ancho">
+    <header class="cabecera">
+      <h2 id="t-dul">Para merendar en El Hatillo</h2>
+      <p>Lo dulce del pueblo, para comer mientras caminas.</p>
+    </header>
+    <ul class="carta">
+      <li><figure class="foto"><img src="img/dulces.jpg" width="1100" height="825" alt="Dulce de lechosa en almíbar servido en un plato" loading="lazy" decoding="async"></figure><div><h3>Dulces criollos</h3><p>Dulce de lechosa, conservas de coco, majarete, dulce de leche y jaleas de frutas.</p></div></li>
+      <li><figure class="foto"><img src="img/cachapa2.jpg" width="1100" height="825" alt="Cachapa cubierta de queso rallado" loading="lazy" decoding="async"></figure><div><h3>Cachapas</h3><p>De maíz tierno, ligeramente dulces, con queso de mano.</p></div></li>
+      <li><figure class="foto"><img src="img/chicha2.jpg" width="1100" height="825" alt="Vaso de chicha venezolana con canela" loading="lazy" decoding="async"></figure><div><h3>Chicha</h3><p>Arroz, leche, azúcar y canela; fría, para el calor.</p></div></li>
+      <li><figure class="foto"><img src="img/churros.jpg" width="1100" height="825" alt="Churros bañados en chocolate, fotografiados en El Hatillo" loading="lazy" decoding="async"></figure><div><h3>Churros con chocolate</h3><p>Crujientes por fuera y suaves por dentro.</p></div></li>
+      <li><figure class="foto"><img src="img/fresas.jpg" width="1100" height="825" alt="Bol de fresas con crema" loading="lazy" decoding="async"></figure><div><h3>Fresas con crema</h3><p>Fresas frescas con crema dulce, para cerrar la tarde.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="mapa-ruta" class="seccion fondo-celeste" aria-labelledby="t-mapa">
+  <div class="ancho">
+    <header class="cabecera">
+      <h2 id="t-mapa">Los diez lugares en el mapa</h2>
+      <p>Toca un punto para ver el nombre y cómo llegar. Los de Caracas van en azul; los de El Hatillo, en rosa.</p>
+    </header>
+    <div class="mapa-caja">
+      <div class="mapa-leyenda" role="group" aria-label="Qué lugares mostrar">
+        <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-filtro="dc" aria-pressed="false">Caracas</button>
+        <button type="button" data-filtro="eh" aria-pressed="false">El Hatillo</button>
+      </div>
+      <div id="mapa" role="region" aria-label="Mapa con los diez lugares"></div>
+      <noscript><p>El mapa necesita JavaScript. Usa los botones «Cómo llegar» de cada lugar.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section id="despedida" class="seccion" aria-labelledby="t-fin">
+  <div class="ancho">
+    <div class="cierre">
+      <h2 id="t-fin">Ya tienes la ruta. Solo falta el día libre.</h2>
+      <p>Marca con «Quiero ir» los lugares que te interesen y ábrelos todos juntos en Google Maps desde «Mi ruta».</p>
+      <figure class="qr">
+        <img src="qr.svg" width="140" height="140" alt="Código QR que abre esta misma guía">
+        <figcaption>Para pasarle la guía a alguien: que escanee el código.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="ancho">
+    <p class="pie-titulo">¡Bienvenido a Venezuela!</p>
+    <details>
+      <summary>Fuentes y créditos de las fotos</summary>
+      <p>Datos históricos contrastados en Wikipedia en español e inglés, el Ministerio del Poder Popular para la Cultura, prensa venezolana y fichas de turismo (diciembre de 2026). Algunas fechas varían entre fuentes; se usan las más respaldadas. Ubicaciones del mapa: OpenStreetMap.</p>
+      <p>Casi todas las fotos son de Wikimedia Commons y Flickr, con licencias libres; las de las hallacas en familia y el Oko-Mural son de Diario de Los Andes y Proyectos MAF. Pulsa cada crédito para ver la foto original.</p>
+      <ul class="creditos"><li><a href="https://commons.wikimedia.org/wiki/File:Altamira,_La_Castellana_en_Caracas,_Venezuela.jpg">Portada: El Ávila sobre Caracas</a>: Schiskin · Public domain</li>
+<li><a href="https://www.flickr.com/photos/7731485@N03/5878877453">Teleférico Waraira Repano</a>: JR2V · CC BY-NC-SA 2.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Calle_Sucre_de_El_Hatillo_2013_000.JPG">Calle de El Hatillo</a>: Veronidae · CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Rosalia_-_El_Hatillo_2012_003.jpg">Iglesia Santa Rosalía</a>: EL Guarito · CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Churros_el_hatillo.JPG">Churros con chocolate</a>: Enano275 at English Wikipedia · Public domain</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Pante%C3%B3n_Nacional_de_Caracas_.jpg">Panteón Nacional</a>: Alexcocopro · CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:PlazaBolivar2004-8.jpg">Plaza Bolívar de Caracas</a>: Kinori · Public domain</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Casa_Natal_del_Libertador_Sim%C3%B3n_Bol%C3%ADvar_-.jpg">Casa Natal del Libertador</a>: Esclasans · CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Museo_Sacro_en_Caracas.jpg">Museo Sacro</a>: JoseGre12 · CC BY 4.0</li>
+<li><a href="https://diariodelosandes.com/cuanto-cuesta-hacer-hallacas-en-trujillo/">Hallacas (tradición)</a>: Diario de Los Andes · derechos de su autor</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:01_-_Cantante.jpg">Parrandas</a>: Luis Jaimes · CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Bnda.jpg">Carnaval</a>: Antonytns · CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_Criollo_Venezolano.jpg">Pabellón criollo</a>: Wilfredo Rodríguez (Wilfredor) · CC BY-SA 4.0</li>
+<li><a href="https://www.flickr.com/photos/silsilva/6574095267/">Asado negro</a>: silvanitasm · CC BY-NC-SA 2.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg">Arepas</a>: Steven Depolo from Grand Rapids, MI, USA · CC BY 2.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Hallacas_con_pan_de_jamon,_plato_Venezuelano.jpg">Hallacas (plato)</a>: Wilfredo Rodríguez (Wilfredor) · CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Cachapa_Con_Queso_e_Mano.JPG">Cachapas (Caracas)</a>: jonathan de Almeida · CC BY-SA 3.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:-Golfeados_en_@bistrobakery_-somosartesanos_te_esperamos_-_45971370795.jpg">Golfeados</a>: nelson suarez · CC BY-SA 2.0</li>
+<li><a href="https://www.flickr.com/photos/12980547@N07/39988224774">Chicha (Caracas)</a>: pochove · CC BY-SA 2.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Bolivar_Square_in_El_Hatillo_3.jpg">Plaza Bolívar de El Hatillo</a>: Wilfredo Rodríguez (Wilfredor) · CC0</li>
+<li><a href="https://www.flickr.com/photos/sinlentes/26045214026/">Hannsi</a>: Hugo Londoño · CC BY-NC-SA 2.0</li>
+<li><a href="https://proyectosmaf.com/el-oko-mural-con-tapas-pet-1-en-el-hatillo-caracas-venezuela/">Oko-Mural</a>: Proyectos MAF · derechos de su autor</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Anakena_ShowCase.jpg">Anfiteatro El Hatillo</a>: AnakenaMusica · CC BY-SA 4.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:El_Hatillo_Church.jpg">Fiestas de Santa Rosalía</a>: Wilfredo Rodríguez (Wilfredor) · CC0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Dulce_de_lechosa.jpg">Dulces criollos</a>: Muago · CC0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Cachapa_con_queso_rallado.jpg">Cachapas (El Hatillo)</a>: Seamar31 at English Wikipedia · Public domain</li>
+<li><a href="https://commons.wikimedia.org/w/index.php?curid=110150269">Chicha (El Hatillo)</a>: Muago · CC0 1.0</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Bol_de_fresas_con_nata.jpg">Fresas con crema</a>: Juan Emilio Prades Bel · CC BY-SA 4.0</li></ul>
+    </details>
+    <p class="firma">Boceto de guía turística · Diciembre de 2026</p>
+  </div>
+</footer>
+
+<div class="flotantes">
+  <button class="arriba" type="button" aria-label="Volver arriba"></button>
+  <button class="boton mi-ruta-boton" type="button" aria-haspopup="dialog">Mi ruta <span class="contador" aria-live="polite">0</span></button>
+</div>
+
+<dialog class="panel-ruta" aria-labelledby="t-ruta">
+  <button class="cerrar" type="button" aria-label="Cerrar"></button>
+  <div class="panel-dentro">
+    <h2 id="t-ruta">Mi ruta</h2>
+    <p class="ruta-vacia">Todavía no marcaste ningún lugar. Pulsa «Quiero ir» en los que te interesen.</p>
+    <ol class="ruta-lista"></ol>
+    <div class="panel-pie">
+      <a class="boton celeste ruta-maps" href="#" target="_blank" rel="noopener" hidden>Abrir la ruta en Google Maps</a>
+      <button class="boton blanco ruta-vaciar" type="button" hidden>Vaciar</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="visor" aria-label="Foto ampliada">
+  <button class="cerrar" type="button" aria-label="Cerrar la foto"></button>
+  <img alt="">
+  <p></p>
+</dialog>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script src="lugares.js?v=df31ee4b" defer></script>
+<script src="interactivo.js?v=c97f0838" defer></script>
+</body>
+</html>
